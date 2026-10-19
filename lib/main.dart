@@ -1,9 +1,9 @@
 // main.dart
-import 'package:clean_architecture/data/usecases/delete_user.dart';
-import 'package:clean_architecture/data/usecases/get_users.dart';
-import 'package:clean_architecture/domain/data_sources/local/user_local_data_sources.dart';
-import 'package:clean_architecture/domain/data_sources/remote/user_remote_data_sources.dart';
-import 'package:clean_architecture/domain/repositories/user_repository_impl.dart';
+import 'package:clean_architecture/data/datasources/local/user_local_data_sources.dart';
+import 'package:clean_architecture/data/datasources/remote/user_remote_data_sources.dart';
+import 'package:clean_architecture/data/repositories/user_repository_impl.dart';
+import 'package:clean_architecture/domain/usecases/delete_user.dart';
+import 'package:clean_architecture/domain/usecases/get_users.dart';
 import 'package:clean_architecture/presentation/user_provider.dart';
 import 'package:clean_architecture/presentation/user_screen.dart';
 import 'package:flutter/material.dart';

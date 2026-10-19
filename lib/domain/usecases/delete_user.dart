@@ -1,4 +1,4 @@
-import '../repositories/user_repository.dart';
+import 'package:clean_architecture/domain/repositories/user_repository.dart';
 
 class DeleteUser {
   final UserRepository repository;

@@ -1,7 +1,7 @@
 // presentation/providers/user_provider.dart
-import 'package:clean_architecture/data/entities/user.dart';
-import 'package:clean_architecture/data/usecases/delete_user.dart';
-import 'package:clean_architecture/data/usecases/get_users.dart';
+import 'package:clean_architecture/domain/entities/user.dart';
+import 'package:clean_architecture/domain/usecases/delete_user.dart';
+import 'package:clean_architecture/domain/usecases/get_users.dart';
 import 'package:flutter/material.dart';
 
 class UserProvider with ChangeNotifier {

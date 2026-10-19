@@ -1,5 +1,5 @@
-import '../entities/user.dart';
-import '../repositories/user_repository.dart';
+import 'package:clean_architecture/domain/entities/user.dart';
+import 'package:clean_architecture/domain/repositories/user_repository.dart';
 
 class GetUsers {
   final UserRepository repository;
